@@ -1,0 +1,74 @@
+/* ====== ESTILO PARA PROYECTOS (RECLUTA) ====== */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #f5f6f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER */
+header {
+    background: #004aad;
+    color: white;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header .volver {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    background: #00357a;
+    padding: 10px 15px;
+    border-radius: 6px;
+}
+
+header .volver:hover {
+    background: #002d6a;
+}
+
+/* TARJETAS DE PROYECTOS */
+.lista-proyectos {
+    width: 90%;
+    margin: 30px auto;
+}
+
+.card-proyecto {
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+
+.card-proyecto h2 {
+    margin-top: 0;
+    color: #004aad;
+}
+
+.card-proyecto p {
+    margin: 10px 0;
+}
+
+.btn-postular {
+    display: inline-block;
+    background: #004aad;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 6px;
+    text-decoration: none;
+    cursor: pointer;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.btn-postular:hover {
+    background: #00357a;
+}

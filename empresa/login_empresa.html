@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Empresa - Reactivando el Futuro</title>
+  <link rel="stylesheet" href="../css/login.css" />
+</head>
+<body class="login-page">
+  <div class="login-wrapper">
+    <!-- Panel izquierdo -->
+    <div class="login-image">
+      <img src="../images/contratacion.jpeg" alt="Imagen empresarial" class="login-bg" />
+    </div>
+
+    <!-- Panel derecho -->
+    <div class="login-container">
+      <h1>Ingreso de Empresas</h1>
+      <form id="loginForm">
+        <label for="email">Correo corporativo:</label>
+        <input type="email" id="email" required placeholder="ejemplo@empresa.com" />
+
+        <label for="password">Contraseña:</label>
+        <input type="password" id="password" required placeholder="••••••••" />
+
+        <button type="submit">Ingresar</button>
+      </form>
+
+      <p class="volver"><a href="../opcion.html">← Volver</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Reactivando el Futuro</p>
+  </footer>
+
+  <script>
+    document.getElementById("loginForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      localStorage.setItem("perfil", "empresa");
+      window.location.href = "index.html";
+    });
+  </script>
+</body>
+</html>

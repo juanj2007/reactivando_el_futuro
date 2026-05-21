@@ -1,0 +1,200 @@
+/* === ESTILO GENERAL === */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f4f6fa;
+  color: #333;
+}
+
+/* === HEADER === */
+header {
+  background-color: #004aad;
+  color: white;
+  padding: 10px 0 0;
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 80px;
+  filter: drop-shadow(0 3px 5px rgba(0, 0, 0, 0.3));
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.8em;
+}
+
+/* === NAV === */
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 0;
+  background-color: #00337a;
+  margin: 10px 0 0;
+}
+
+nav ul li {
+  margin: 0 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  padding: 10px 15px;
+  display: inline-block;
+  border-radius: 5px;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #0052cc;
+}
+
+/* === MAIN === */
+main {
+  padding: 40px 10%;
+}
+
+/* === INTRO === */
+.intro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.intro h2 {
+  color: #004aad;
+  font-size: 1.8em;
+  margin-bottom: 10px;
+}
+
+/* === GRID DE RECLUTAS === */
+.reclutas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.recluta-card {
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.recluta-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.recluta-card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.recluta-card h3 {
+  color: #004aad;
+  margin-bottom: 10px;
+}
+
+.recluta-card p {
+  font-size: 0.95em;
+  margin-bottom: 15px;
+}
+
+/* === BOTÓN CONTACTAR === */
+.contactar {
+  background-color: #004aad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.contactar:hover {
+  background-color: #00337a;
+}
+
+/* === FOOTER === */
+footer {
+  background-color: #004aad;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  font-size: 14px;
+  margin-top: 40px;
+}
+/* === HEADER GLOBAL === */
+header {
+  background-color: #004aad;
+  color: white;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.2);
+}
+
+.header-content {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  gap: 15px;
+}
+
+.logo {
+  width: 70px;
+  height: auto;
+  background: transparent;
+  filter: drop-shadow(0 3px 6px rgba(0,0,0,0.3));
+}
+
+header h1 {
+  font-size: 1.8em;
+  font-weight: bold;
+  margin: 0;
+}
+
+/* === NAV === */
+nav {
+  background-color: #00337a;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+nav ul li {
+  margin: 0;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 12px 18px;
+  display: block;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+  background-color: #0052cc;
+}

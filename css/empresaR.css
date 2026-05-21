@@ -1,0 +1,77 @@
+/* ==== ESTILO GENERAL ==== */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f9;
+    margin: 0;
+    padding: 0;
+}
+
+h2 {
+    text-align: center;
+    margin-top: 25px;
+    color: #0a3f8a;
+    font-size: 32px;
+}
+
+/* ==== CONTENEDOR DE TARJETAS ==== */
+
+.contenedor-empresas {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 25px;
+    padding: 30px;
+    width: 90%;
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* ==== TARJETAS ==== */
+
+.card-empresa {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    border-top: 6px solid #0a3f8a;
+    transition: .2s ease-in-out;
+}
+
+.card-empresa:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.23);
+}
+
+/* ==== TÍTULO ==== */
+
+.card-empresa h3 {
+    margin-top: 0;
+    color: #0a3f8a;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* ==== TEXTO ==== */
+
+.card-empresa p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #333;
+}
+
+.card-empresa strong {
+    color: #0a3f8a;
+}
+
+/* ==== RESPONSIVE ==== */
+
+@media (max-width: 600px) {
+    .contenedor-empresas {
+        grid-template-columns: 1fr;
+        padding: 15px;
+    }
+
+    .card-empresa {
+        padding: 18px;
+    }
+}

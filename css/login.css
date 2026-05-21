@@ -1,0 +1,49 @@
+/* ------------------------------
+   LOGIN RECLUTA
+--------------------------------*/
+
+body {
+    background: #f4f6f9;
+    font-family: Arial, sans-serif;
+}
+
+.login-container {
+    max-width: 380px;
+    margin: 50px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #aaa;
+}
+
+button {
+    width: 100%;
+    background: #0057D8;
+    padding: 10px;
+    border-radius: 8px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #003B92;
+}
+
+.crear-cuenta {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    color: #0057D8;
+    font-weight: bold;
+}
+

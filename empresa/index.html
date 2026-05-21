@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reactivando el Futuro</title>
+  <link rel="stylesheet" href="../css/index.css">
+</head>
+<body>
+  <header>
+    <!-- Encabezado común -->
+<div id="header-placeholder"></div>
+
+<script>
+  fetch("../componentes/header.html")
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById("header-placeholder").innerHTML = data;
+    });
+</script>
+
+    <div class="header-content">
+      <h1>Reactivando el Futuro</h1>
+      <img src="../images/logo.PNG" alt="Banner decorativo" class="header-img">
+    </div>
+    <nav>
+      <ul id="menu"></ul>
+    </nav>
+  </header>
+
+  <main id="contenido"></main>
+
+  <footer>
+    <p>&copy; 2025 Reactivando el Futuro</p>
+  </footer>
+
+  <script>
+  
+    const perfil = localStorage.getItem("perfil");
+    const menu = document.getElementById("menu");
+    const contenido = document.getElementById("contenido");
+
+    if (!perfil) {
+      
+      window.location.href = "opcion.html";
+    }
+
+    
+    if (perfil === "empresa") {
+      menu.innerHTML = `
+        <li><a href="proyecto.html">Proyecto</a></li>
+        <li><a href="reclutas.html">Reclutas</a></li>
+        <li><a href="#" id="cerrarSesion">Cerrar sesión</a></li>
+      `;
+    } else if (perfil === "recluta") {
+      menu.innerHTML = `
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="proyecto.html">Empresas</a></li>
+        <li><a href="#" id="cerrarSesion">Cerrar sesión</a></li>
+      `;
+    }
+
+    if (perfil === "empresa") {
+      contenido.innerHTML = `
+        <section class="bienvenida">
+          <h2>Bienvenida, Empresa</h2>
+          <p>Aquí podrás encontrar jóvenes talentos listos para incorporarse al mundo laboral.</p>
+        </section>
+
+        <section class="ultimos-reclutas">
+          <h2>Últimos Reclutas Registrados</h2>
+
+          <div class="card">
+            <h3>Camila Rodríguez</h3>
+            <p>Joven proactiva de 24 años, recién graduada en Administración de Empresas.
+            Busca su primera experiencia laboral en el área de recursos humanos o gestión organizacional.</p>
+            <button>Contactar</button>
+          </div>
+
+          <div class="card">
+            <h3>Luis Méndez</h3>
+            <p>Técnico en sistemas de 31 años con más de 5 años de experiencia en soporte técnico.
+            Está en busca de nuevas oportunidades laborales donde pueda aplicar sus conocimientos en redes y mantenimiento de equipos.</p>
+            <button>Contactar</button>
+          </div>
+        </section>
+      `;
+    } else if (perfil === "recluta") {
+      contenido.innerHTML = `
+        <section class="bienvenida">
+          <h2>Bienvenido, Recluta</h2>
+          <p>Explora las empresas que buscan nuevos talentos y postúlate a tus vacantes favoritas.</p>
+        </section>
+
+        <section class="empresas-destacadas">
+          <h2>Empresas Destacadas</h2>
+
+          <div class="card">
+            <h3>Konecta</h3>
+            <p>Empresa líder en el sector de contact center. Busca nuevos talentos para roles en servicio al cliente, soporte técnico y gestión de datos.</p>
+            <button>Ver Vacantes</button>
+          </div>
+
+          <div class="card">
+            <h3>Globant</h3>
+            <p>Compañía de tecnología que impulsa la innovación digital. Ofrece programas de desarrollo para aprendices en programación y diseño UX.</p>
+            <button>Ver Vacantes</button>
+          </div>
+        </section>
+      `;
+    }
+
+    // === Botón de cerrar sesión ===
+    document.addEventListener("click", (e) => {
+      if (e.target.id === "cerrarSesion") {
+        localStorage.removeItem("perfil");
+        window.location.href = "opcion.html";
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+/* CONTENEDOR PRINCIPAL */
+.register-wrapper {
+  display: flex;
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* COLUMNA IZQUIERDA - IMAGEN */
+.register-image {
+  width: 40%;
+  background: #0057d8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.register-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* COLUMNA DERECHA - FORMULARIO */
+.register-container {
+  width: 60%;
+  padding: 40px 50px;
+  background: white;
+  overflow-y: scroll;
+}
+
+.register-container h1 {
+  color: #0057d8;
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+/* CAMPOS */
+label {
+  font-weight: 600;
+  margin-top: 12px;
+  display: block;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 12px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+/* BOTÓN REGISTRAR */
+.btn-registrar {
+  width: 100%;
+  padding: 14px;
+  margin-top: 20px;
+  background-color: #0057d8;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.btn-registrar:hover {
+  background-color: #0046ad;
+}
+
+/* BOTÓN VOLVER */
+.volver {
+  display: block;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 16px;
+  font-weight: bold;
+  text-decoration: none;
+  color: #0057d8;
+}
+
+.volver:hover {
+  color: #003c8f;
+}
